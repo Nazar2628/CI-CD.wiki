@@ -10,37 +10,37 @@
 
 4. Click on new repository and provide the repo name
 
-![image](https://github.com/user-attachments/assets/02772500-ad15-4a0c-a4f4-be3ac4ef0404)
+![image](https://github.com/user-attachments/assets/1e561481-7ac6-4021-ae31-97086f954b5d)
 
 5. Click on create
 
 6. Find the below newly created repo with name SampleProject
 
-![image](https://github.com/user-attachments/assets/6a0d5fd8-4c42-44c1-824d-843b94990e7f)
+![image](https://github.com/user-attachments/assets/1211f5e3-69d9-476f-b8a5-f9a667768c27)
 
 7. Click on clone to start working on it.
 
-![image](https://github.com/user-attachments/assets/f65f47cf-5017-498e-bc16-a27ad1175105)
+![image](https://github.com/user-attachments/assets/2bb6b22d-5fb3-4d97-ac1f-117a76e14cb2)
 
-8. Copy the URL from the commandline and clone it in the local folder
+8. Click the on visual studio and clone it in the local folder
 
-![image](https://github.com/user-attachments/assets/8ea71b21-3f60-42ae-8be1-879a2f846e35)
+![image](https://github.com/user-attachments/assets/b0fd4dbf-d02e-4552-8035-27b7e1753e5c)
 
 9. After cloning the project in the local folder
 
-![image](https://github.com/user-attachments/assets/239159d2-2bc7-4d7c-be2d-b7650441273a)
+![image](https://github.com/user-attachments/assets/3fd5bae7-0439-48e4-b878-8fd151241a2b)
 
 10. Launch the Visual Studio and select the cloned repository folder and create MVC application
 
-![image](https://github.com/user-attachments/assets/fba243ce-0f6d-4416-8455-8e996eab6efe)
+![image](https://github.com/user-attachments/assets/249633b7-17b1-46ec-9c36-33c7d571aa15)
 
 11. Click on create and project will be created like below snippet
 
-![image](https://github.com/user-attachments/assets/f2c5fa8b-f53e-4cc4-924c-1680dd0b3684)
+![image](https://github.com/user-attachments/assets/bb6b2f3c-419e-4422-ae42-e73f64043296)
 
 12. Find the staged inital commit changes and click on commit Stage and push.
 
-![image](https://github.com/user-attachments/assets/d2b411f6-58c8-4466-bb6b-101143ef6228)
+![image](https://github.com/user-attachments/assets/7c5fbc2c-cbaa-446a-a7f3-4a72183baa0c)
 
 13. After push you'll find the below snippet
 
@@ -84,7 +84,7 @@
 
 24. Click on create to create new web app
 
-![image](https://github.com/user-attachments/assets/784db616-1776-40c8-9b50-a90d6f2a0461)
+![image](https://github.com/user-attachments/assets/c98dfa6b-9024-41af-a401-6718716bd19a)
 
 25. Search for web app in market place and select the web app.
 
