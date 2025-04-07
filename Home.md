@@ -6,7 +6,7 @@
 
 3. Navigate to your project and create a new repository under the Repos section.
 
-![image](https://github.com/user-attachments/assets/53fe9d77-1cfe-42a8-b707-b1f3a826f565)
+![image](https://github.com/user-attachments/assets/723b0396-9e57-4423-b6d2-ec25aad7c54b)
 
 4. Click on new repository and provide the repo name
 
