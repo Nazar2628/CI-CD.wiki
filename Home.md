@@ -116,7 +116,7 @@
 
 32. Click on Tasks and select the Azure subscription and select the newly created web app
 
-![image](https://github.com/user-attachments/assets/1a1ca1bf-31da-41ec-9761-7af591c55240)
+![image](https://github.com/user-attachments/assets/aecacb99-6290-42a8-880a-3c280643ee10)
 
 33. Click on save and create the release
 
