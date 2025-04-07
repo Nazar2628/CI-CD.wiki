@@ -96,7 +96,7 @@
 
 27. Click on review and create
 
-![image](https://github.com/user-attachments/assets/bab2d58e-23eb-42aa-9b80-cfc9589f6173)
+![image](https://github.com/user-attachments/assets/727e7952-a389-43db-a7f0-4a2bf783c306)
 
 28. Review the template and click on create
 
