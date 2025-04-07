@@ -120,7 +120,7 @@
 
 33. Click on save and create the release
 
-![image](https://github.com/user-attachments/assets/fe470626-61dc-4a3d-8a6e-f91011d96611)
+![image](https://github.com/user-attachments/assets/8554e947-1dc7-4aca-823b-66ad36014833)
 
 Here's a summarized version of the entire process, from setting up the repository and creating an MVC application to deploying it using Azure DevOps pipelines
  
